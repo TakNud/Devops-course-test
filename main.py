@@ -5,8 +5,5 @@ data = {"key":"values"}
 
 res = request.post(url,data)
 
-TESTESTESTE
-TESTESTESTE
-TESTESTESTE
-TESTESTESTE
-TESTESTESTE
+print(res)
+print("TESTESTEST")
